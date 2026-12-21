@@ -1,0 +1,1 @@
+function e(e){if(typeof document>`u`)return;let t=document.getElementById(`a11y-announcer`);t||(t=document.createElement(`div`),t.id=`a11y-announcer`,t.className=`sr-only`,t.setAttribute(`aria-live`,`polite`),t.setAttribute(`aria-atomic`,`true`),document.body.appendChild(t)),t.textContent=``,setTimeout(()=>{t&&(t.textContent=e)},50)}export{e as t};
